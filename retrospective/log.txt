@@ -1,0 +1,96 @@
+commit 18168c8c198864c45e12e28a7822bfd38463572f
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 08:08:44 2023 -0400
+
+    Added screenshot of repository graph
+
+commit 2a3f0b590de33384d6ea34e57fc0014eb98c094d
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 08:07:04 2023 -0400
+
+    Added git tag version
+
+commit f111ca9b0bf3b470703378a9a3688163d69dac6a
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 07:54:43 2023 -0400
+
+    Added Screenshot7.jpg, the repository graph.
+
+commit 806cdc1ce872e1f71d3175d229d4bd14208fa0b4
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 07:48:09 2023 -0400
+
+    Added screenshot of resolving conflicts
+
+commit 0234ae27310dd27033d6666bf5cd9eea632062f1
+Merge: c8897a3 179f41d
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 07:40:14 2023 -0400
+
+    Resolved merging conflict in README.md
+
+commit 179f41d61a65c2895fd37b08419766e0583715f1
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 07:38:02 2023 -0400
+
+    Added conflicting Git version to README.md on Test branch
+
+commit c8897a35a5dd70afa4efcb0d09fa41ce926e698f
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 07:37:03 2023 -0400
+
+    Added git version to Readme.md
+
+commit bc0397cf602e395b080f8e1646ccfb12cf3e6d84
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 07:32:31 2023 -0400
+
+    Error
+
+commit 832cca9c97df1710890d94269db8645105fca5c5
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 07:27:20 2023 -0400
+
+    Added Git version to Readme.md
+
+commit c76bbb677515ee6ee6db56e3eaef1d2e15ee458b
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 07:14:54 2023 -0400
+
+    Added Screenshot5.jpg, which is a screenshot of my repository graph.
+
+commit 8636609737c475d47124b5c46feaa838936ac942
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 07:12:02 2023 -0400
+
+    Edited Readme.md to have my student id. Added Screenshot4.jpg
+
+commit b22fc8c7c237f2024d089fb315368cec95c90e79
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 06:36:09 2023 -0400
+
+    Edited team.html's H2 and Title to be 'Velox'. Added Screenshot3.jpg
+
+commit 839577254d1b45ae5ab8aa066a060e8198e85f8c
+Author: Max <mbabad2@wgu.edu>
+Date:   Sun Sep 10 06:27:59 2023 -0400
+
+    Edited services.html's H2 and Title to be 'Velox'. Added Screenshot2.jpg
+
+commit 4bb71724360db5335cb083782049f4543a7ae963
+Author: Max <mbabad2@wgu.edu>
+Date:   Sat Sep 9 03:07:19 2023 -0400
+
+    Edited H2 and Title in index.html to be Velox and added Screenshot1.jpg
+
+commit 194e1b48597d51a13e257693e74da80d2882b5c7
+Author: matt.alexander8 <matt@twocom.com>
+Date:   Thu Aug 24 14:47:21 2023 -0400
+
+    Added intial project
+
+commit 959a15aab3bfa9f105acbbf5d66930b053d28249
+Author: Matt Alexander <matt@twocom.com>
+Date:   Thu Aug 24 17:21:16 2023 +0000
+
+    Initial commit
