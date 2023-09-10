@@ -1,0 +1,11 @@
+Merge Conflict Resolution (Part E1):
+In my Working branch, I added the readme.md file with the changes of adding "Git version 2.39.1.windows.1" to the file. I commited. Then I switched to the Test branch. I edited the Readme.md 
+file to have no git version, then I commited. Then I went back to the Working branch and and merged Test with Working. There was an error: "Auto-merging README.md
+CONFLICT (content): Merge conflict in README.md
+Automatic merge failed; fix conflicts and then commit the result. " I fixed the merge conflict by deleting both changes and just put the line as "# Git version 2.39.1.". 
+So I deleted both changes and just set the git version in readme.md to "Git version 2.39.1."
+
+Changes in Part C1:
+1. Describe the first change made in Part C1: Edited H2 and Title in index.html to be Velox and added Screenshot1.jpg, a screenshot of the command prompt.
+2. Describe the second change made in Part C1: Edited services.html's H2 and Title to be 'Velox'. Added Screenshot2.jpg, a screenshot of the command prompt.
+3. Describe the third change made in Part C1: Edited team.html's H2 and Title to be 'Velox'. Added Screenshot3.jpg, a screenshot of the command prompt.
